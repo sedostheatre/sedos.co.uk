@@ -9,7 +9,7 @@ redirectFrom:
 ---
 ## Financial Assistance Scheme
 
-At Sedos, we understand that participating in a show can be financially challenging. Staying true to our inclusive values, we believe that socio-economic factors should never stand in the way of exceptional talent.
+At Sedos, we understand that participating in a show can be financially challenging. Staying true to our inclusive values, we believe that socio-economic factors should never stand in the way of taking part.
 
 That’s why we offer a Financial Assistance Scheme for cast members who may not be able to take part without support. Thanks to the generosity of donors, the scheme helps cover membership and participation fees, either partially or fully, ensuring that financial constraints don’t hinder your opportunity to shine on stage.
 
