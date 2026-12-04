@@ -58,7 +58,7 @@ sections:
 
       **THE COURTIER** | Taylor Hooper (he/him)\
 
-      **THE GOSSIBS / ENSEMBLE** | Amy Perkis (she/they), Green Aldris (she/her), Joel Bradley (he/him), Juliette Danvers (she/her), Lilah Murphy-Hyman (she/her), Lucy Handscomb, Millie Butler (she/her), Siddharta Adaikalaraj (he/him)\
+      **THE GOSSIBS / ENSEMBLE** | Amy Perkis (she/they), Green Idrees (she/her), Joel Bradley (he/him), Juliette Danvers (she/her), Lilah Murphy-Hyman (she/her), Lucy Handscomb, Millie Butler (she/her), Siddharta Adaikalaraj (he/him)\
 
       \
 
