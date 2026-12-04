@@ -22,12 +22,53 @@ box-office-link: https://sedos.ticketsolve.com/shows/1173677274/events
 box-office-text: Book tickets
 sections:
   - order: 1
-    title: CREATIVE TEAM
-    body: |-
+    title: CAST AND CREATIVE TEAM
+    body: >-
+      **CAST**\
+
+      \
+
+      **NELL GWYNN** | Catherine Russell (she/her)\
+
+      **KING CHARLES II** | Patrick Culhane (he/him)\
+
+      **CHARLES HAR**T | Simon Ginty (he/him)\
+
+      **ROSE GWYNN** | Deborah Ferro (she/her)\
+
+      **MA GWYNN** | Celia Byrne (she/her)\
+
+      **THOMAS KILLIGREW** | Andrew Boyer (he/him)\
+
+      **JOHN DRYDEN** | Theo Tompkins (he/him)\
+
+      **NANCY** | Ruby Barry (she/her)\
+
+      **EDWARD KYNASTON** | Nathan Cherokoff (he/him)\
+
+      **NED SPIGGET** | Christian Brunskill (he/him)\
+
+      **QUEEN CATHERINE** | Sarah Divall (she/her)\
+
+      **LORD ARLINGTON** | Richard Evans (he/him)\
+
+      **LADY CASTLEMAINE** | Charlotte Levy (she/her)\
+
+      **LOUISE DE KEROUALLE** | Lora Jones (she/her)\
+
+      **THE COURTIER** | Taylor Hooper (he/him)\
+
+      **THE GOSSIBS / ENSEMBLE** | Amy Perkis (she/they), Green Aldris (she/her), Joel Bradley (he/him), Juliette Danvers (she/her), Lilah Murphy-Hyman (she/her), Lucy Handscomb, Millie Butler (she/her), Siddharta Adaikalaraj (he/him)\
+
+      \
+
       **CREATIVE TEAM**
 
+
       **DIRECTOR** | Emma J Leaver (she/her)\
+
       **PRODUCERS** | Clare Harding (she/her) and Ellen Redgrave (they/them)\
+
       **ASSISTANT DIRECTOR** | Livvy Perrett (she/they)
   - order: 2
     title: CONTENT WARNINGS
@@ -53,8 +94,6 @@ As Nell’s world expands, so does the stage she’s performing on – from the 
 “What also fascinates me is Nell’s constantly shifting sense of identity. She’s an orange seller, an actress, a sister, a lover and eventually part of the royal court, but she’s continually working out which of those roles define her and what she’s prepared to give up – or not give up – for the others. There’s something very modern in that tension, particularly for women: the expectation that we can somehow reconcile ambition, love, family and our own sense of self without compromising any of them.
 
 “And I’m really excited by the play-within-a-play nature of the show. We move between performance, rehearsal and backstage, and I want to have fun letting the audience see some of the creativity, chaos and teamwork that goes into making theatre. That feels particularly lovely for a Sedos audience, because it’s a world so many of us know incredibly well.”
-
-**AUDITIONS:** information about [*Nell Gwynn* auditions](https://www.sedos.co.uk/events/nell-gwynn-auditions) has now been released. 
 
 **SPECIAL OFFER:** book any four shows (or more) in our 2027 season in one transaction and receive a 25% discount. [More info.](https://www.sedos.co.uk/news/2026-10-01-2027-sedos-season) 
 
