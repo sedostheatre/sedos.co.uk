@@ -16,11 +16,11 @@ In what’s becoming an annual tradition, we’re coming together with our frien
 
 Whether you join us for the warm-up or meet us at the tree, we’d love to see you there.
 
-**Date:** Sunday 20 December
-**Optional rehearsal:** 11.30am at [12 Bride Lane](https://www.sedos.co.uk/venues/12-bride-lane), London EC4Y 8EQ
-**Carolling:** 2-3pm in Trafalgar Square
-**Dress code:** Festive red – with plenty of warm layers!
-**Cost:** free to attend. Places are limited.
+**Date:** Sunday 20 December\
+**Optional rehearsal:** 11.30am at [12 Bride Lane](https://www.sedos.co.uk/venues/12-bride-lane), London EC4Y 8EQ\
+**Carolling:** 2-3pm in Trafalgar Square\
+**Dress code:** Festive red – with plenty of warm layers!\
+**Cost:** free to attend. Places are limited
 
 **[Book your place](https://docs.google.com/forms/d/e/1FAIpQLSdOdIu3nP047-g5EtxgoNj7bFapTxai4cmCIzK3LAISjZHxpw/viewform)**
 
