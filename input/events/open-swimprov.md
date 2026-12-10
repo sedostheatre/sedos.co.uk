@@ -1,7 +1,8 @@
 ---
 title: Open Swimprov
 times:
-  - time: 2026-12-01 19:30
+  - time: 2027-02-02 19:30
+  - time: 2027-03-02 19:30
 image: /assets/simprov-july-24-3.jpg
 venue: Shoreditch Balls
 recurrence: ""
@@ -32,11 +33,14 @@ Find out more about [Simprov](https://www.sedos.co.uk/regular-events/simprov).
 
 ## **Featuring Upcoming Acts...**
 
-**1 December 2026** | Simprov with guest acts Improper Improv and Whose Time Is It Anyway?
+**2 February 2027** | Simprov with guest acts PigeonHole and Robarry
 
-![](/assets/improper_landscape.jpg)
+![](/assets/pigeonhole.jpg)
 
-![](/assets/whose-time-is-it-anyway.jpg)
+![](/assets/robarry.png)
+
+\
+**2 March 2027** | Simprov with guest acts TBC
 
 ![](/assets/simprov-logo-800.jpg)
 
