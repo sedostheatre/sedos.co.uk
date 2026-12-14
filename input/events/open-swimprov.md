@@ -40,7 +40,7 @@ Find out more about [Simprov](https://www.sedos.co.uk/regular-events/simprov).
 ![](/assets/robarry.png)
 
 \
-**2 March 2027** | Simprov with guest acts TBC
+**2 March 2027** | Simprov with guest act Horse House 
 
 ![](/assets/simprov-logo-800.jpg)
 
