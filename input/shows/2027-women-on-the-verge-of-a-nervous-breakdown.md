@@ -5,7 +5,7 @@ authors: Book by JEFFREY LANE
 authors2: Music and Lyrics by DAVID YAZBEK
 authors3: Based on the film by PEDRO ALMODÓVAR
 subtitle: Nobody wants to find out a relationship is over via their answerphone.
-  Just ask Pepa
+  Just ask Pepa...
 showtimes:
   - time: 2027-07-13 19:30
   - time: 2027-07-14 19:30
@@ -39,7 +39,10 @@ sections:
       **PRODUCER** | Izzi Richardson (she/her) 
 
 
-      The team are seeking designers for set, sound, lighting, video production, costume and props – please contact [production@sedos.co.uk](mailto:production@sedos.co.uk) if you are interested.
+      **COSTUME DESIGN** | Izzy Bosomworth (she/her) 
+
+
+      The team are seeking designers for set, sound, lighting, video production and props – please contact [production@sedos.co.uk](mailto:production@sedos.co.uk) if you are interested.
   - order: 2
     title: CONTENT WARNINGS
     body: This production includes strong language, adult content, references to
