@@ -39,7 +39,10 @@ sections:
       **PRODUCER** | Izzi Richardson (she/her) 
 
 
-      The team are seeking designers for set, sound, lighting, video production, costume and props – please contact [production@sedos.co.uk](mailto:production@sedos.co.uk) if you are interested.
+      **COSTUME DESIGN** | Izzy Bosomworth (she/her) 
+
+
+      The team are seeking designers for set, sound, lighting, video production and props – please contact [production@sedos.co.uk](mailto:production@sedos.co.uk) if you are interested.
   - order: 2
     title: CONTENT WARNINGS
     body: This production includes strong language, adult content, references to
