@@ -5,7 +5,7 @@ authors: Book by JEFFREY LANE
 authors2: Music and Lyrics by DAVID YAZBEK
 authors3: Based on the film by PEDRO ALMODÓVAR
 subtitle: Nobody wants to find out a relationship is over via their answerphone.
-  Just ask Pepa
+  Just ask Pepa...
 showtimes:
   - time: 2027-07-13 19:30
   - time: 2027-07-14 19:30
