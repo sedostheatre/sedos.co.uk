@@ -96,6 +96,35 @@ sections:
       <div class="video-responsive"><?# YouTube 12yAZTx2pRI /?></div>
 
       <div class="video-responsive"><?# YouTube wke300h86Ck /?></div>
+  - order: 4
+    title: REVIEWS
+    body: >-
+      >Still amazingly relevant… superbly well written, moving from
+      heartbreaking emotion to comedy in the blink of an eye. It has been
+      brought to the stage by a fantastically talented team of creatives and
+      cast who really understand the work.
+
+      ><footer><cite><a target="_blank" href="https://www.londontheatre1.com/reviews/angels-in-america-bridewell-theatre/">Angels in America, 2026, London Theatre 1 (*****)</a></cite></footer>
+
+
+      >Director David Gregory brings stories together with exceptional assurance… the audience is left wanting to see Part Two.
+
+      ><footer><cite><a target="_blank" href="https://northwestend.com/angels-in-america-part-one-millennium-approaches-bridewell-theatre/">Angels in America, 2026, North West End (****)</a></cite></footer>
+
+
+      >Robert J. Stanex’s Prior is the beating heart of the production, effortlessly shifting between camp wit, raw vulnerability and hard-won hope… the production’s conviction, heart and flair shine through.
+
+      ><footer><cite><a target="_blank" href="https://thespyinthestalls.com/2026/11/angels-in-america-2/">Angels in America, 2026, The Spy in the Stalls</a></cite></footer>
+
+
+      >Distinguishing each scene’s message requires spotless cast chemistry and a director willing to put his heart and soul into every precious word. Remarkably, Sedos theatre society has both.
+
+      ><footer><cite><a target="_blank" href="https://everything-theatre.co.uk/2026/11/review-angels-in-america-bridewell-theatre/">Angels in America, 2026, Everything Theatre (*****)</a></cite></footer>
+
+
+      >This production of Angels in America easily beats much of the West End for pure bravado and talent. Superb!
+
+      ><footer><cite><a target="_blank" href="https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/">Angels in America, 2026, Terence Eden (*****)</a></cite></footer>
 metaTitle: Angels in America plays at the Bridewell Theatre 19-28 November 2026
 metaDescription: Angels in America, the Tony- and Pulitzer-winning masterpiece
   that defined a generation. It is part of Sedos’ 2026 season and plays at the
