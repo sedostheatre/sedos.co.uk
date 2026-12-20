@@ -7,7 +7,7 @@ year: 2026
 
 ^^^
 ![Dress rehearsal photo from Sedos’ production of Angels in America](/assets/55665620024_641862e4c9_c.jpg)
-^^^ Angles in America
+^^^ Angels in America
 
 >Still amazingly relevant… superbly well written, moving from heartbreaking emotion to comedy in the blink of an eye. It has been brought to the stage by a fantastically talented team of creatives and cast who really understand the work.
 ><footer><cite><a target="_blank" href="https://www.londontheatre1.com/reviews/angels-in-america-bridewell-theatre/">Angels in America, 2026, London Theatre 1 (*****)</a></cite></footer>
